@@ -30,6 +30,8 @@ class SequoiaSq < Formula
   depends_on "nettle"
   depends_on "openssl@3"
 
+  conflicts_with "sq", "squirrel-lang", because: "both install `sq` binaries"
+
   uses_from_macos "llvm" => :build
   uses_from_macos "bzip2"
   uses_from_macos "sqlite"
