@@ -90,7 +90,12 @@ class Dxpy < Formula
     ENV["AWS_CRT_BUILD_USE_SYSTEM_LIBCRYPTO"] = "1"
     ENV["AWS_CRT_BUILD_USE_SYSTEM_LIBS"] = "1"
 
-    virtualenv_install_with_resources
+    venv = virtualenv_install_with_resources(without: "websocket-client")
+
+    resource("websocket-client").stage do
+      inreplace "setup.py", "import pkg_resources\n", ""
+      venv.pip_install Pathname.pwd
+    end
   end
 
   test do
