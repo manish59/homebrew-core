@@ -26,6 +26,8 @@ class Wiredtiger < Formula
   depends_on "snappy"
   depends_on "zstd"
 
+  conflicts_with "worktrunk", because: "both install `wt` binaries"
+
   uses_from_macos "python" => :build
 
   on_linux do
