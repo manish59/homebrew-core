@@ -1,8 +1,8 @@
 class Koji < Formula
   desc "Interactive CLI for creating conventional commits"
   homepage "https://github.com/cococonscious/koji"
-  url "https://github.com/cococonscious/koji/archive/refs/tags/v3.3.1.tar.gz"
-  sha256 "fe3a56bc7f0829d434b82d8bda51c6cae7dbc909a1ae7980b31c63338349af73"
+  url "https://github.com/cococonscious/koji/archive/refs/tags/v3.4.0.tar.gz"
+  sha256 "3d428fe87cb163128b79730d396ae42f408ea1a035e11174de0ac84e63469639"
   license "MIT"
   head "https://github.com/cococonscious/koji.git", branch: "main"
 
