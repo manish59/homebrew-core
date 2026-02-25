@@ -1,8 +1,8 @@
 class Teleport < Formula
   desc "Modern SSH server for teams managing distributed infrastructure"
   homepage "https://goteleport.com/"
-  url "https://github.com/gravitational/teleport/archive/refs/tags/v18.7.0.tar.gz"
-  sha256 "a57250671a1879498c629a0f6c06774c62423acf40f193bef438cb0384e75c93"
+  url "https://github.com/gravitational/teleport/archive/refs/tags/v18.7.1.tar.gz"
+  sha256 "6e783e34859e152a05918e9254b91779a7f001ddaad0b2ad86f41193cf0c62b9"
   license all_of: ["AGPL-3.0-or-later", "Apache-2.0"]
   head "https://github.com/gravitational/teleport.git", branch: "master"
 
